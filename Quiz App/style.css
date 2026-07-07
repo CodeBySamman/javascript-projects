@@ -1,0 +1,139 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:linear-gradient(135deg,#001e4d,#003b8b);
+}
+
+.app{
+    width:100%;
+    max-width:650px;
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+.app h3{
+    font-size:2rem;
+    color:#001e4d;
+    border-bottom:2px solid #e5e5e5;
+    padding-bottom:15px;
+    margin-bottom:20px;
+}
+
+.quiz h2{
+    font-size:1.4rem;
+    color:#001e4d;
+    margin-bottom:20px;
+    line-height:1.5;
+}
+
+.btn{
+    width:100%;
+    padding:14px 16px;
+    margin:10px 0;
+    border:2px solid #001e4d;
+    border-radius:10px;
+    background:#fff;
+    color:#001e4d;
+    font-size:1rem;
+    font-weight:500;
+    text-align:left;
+    cursor:pointer;
+    transition:.3s ease;
+}
+
+.btn:hover:not([disabled]){
+    background:#001e4d;
+    color:#fff;
+    transform:translateX(5px);
+}
+
+.btn:disabled{
+    cursor:not-allowed;
+}
+
+.correct{
+    background:#9aeabc !important;
+    border-color:#28a745;
+    color:#000;
+}
+
+.incorrect{
+    background:#ff9393 !important;
+    border-color:#dc3545;
+    color:#000;
+}
+
+#next-btn{
+    display:none;
+    width:180px;
+    padding:12px;
+    margin:25px auto 0;
+    border:none;
+    border-radius:10px;
+    background:#001e4d;
+    color:#fff;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#next-btn:hover{
+    background:#003b8b;
+}
+
+@media (max-width:768px){
+
+    .app{
+        padding:25px;
+    }
+
+    .app h3{
+        font-size:1.7rem;
+    }
+
+    .quiz h2{
+        font-size:1.2rem;
+    }
+}
+
+@media (max-width:480px){
+
+    body{
+        padding:15px;
+    }
+
+    .app{
+        padding:20px;
+        border-radius:15px;
+    }
+
+    .app h3{
+        font-size:1.4rem;
+    }
+
+    .quiz h2{
+        font-size:1rem;
+    }
+
+    .btn{
+        font-size:.95rem;
+        padding:12px;
+    }
+
+    #next-btn{
+        width:100%;
+    }
+}

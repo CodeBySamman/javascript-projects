@@ -1,0 +1,167 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#e3edf7;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    overflow-x:hidden;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.skill{
+    width:160px;
+    height:220px;
+    position:relative;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.outer{
+    width:160px;
+    height:160px;
+    padding:20px;
+    border-radius:50%;
+    background:#e3edf7;
+    box-shadow:
+        6px 6px 10px -1px rgba(0,0,0,0.15),
+        -6px -6px 10px -1px rgba(255,255,255,0.7);
+}
+
+.inner{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#e3edf7;
+    box-shadow:
+        inset 4px 4px 6px -1px rgba(0,0,0,0.2),
+        inset -4px -4px 6px -1px rgba(255,255,255,0.7),
+        -0.5px -0.5px 0px rgba(255,255,255,1),
+        0.5px 0.5px 0px rgba(0,0,0,0.15),
+        0px 12px 10px -10px rgba(0,0,0,0.05);
+}
+
+#number,
+#number2,
+#number3{
+    font-size:24px;
+    font-weight:600;
+    color:#555;
+}
+
+svg{
+    position:absolute;
+    top:0;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+circle{
+    fill:none;
+    stroke:url(#GradientColor);
+    stroke-width:20px;
+    stroke-linecap:round;
+    stroke-dasharray:472;
+    stroke-dashoffset:472;
+    animation:anim 2s linear forwards;
+}
+
+@keyframes anim{
+    100%{
+        stroke-dashoffset:165;
+    }
+}
+
+.skill h2{
+    margin-top:15px;
+    font-size:1.3rem;
+    font-weight:700;
+    color:#333;
+}
+
+/* Tablet */
+@media (max-width:768px){
+
+    .container{
+        gap:30px;
+    }
+
+    .skill{
+        width:150px;
+        height:210px;
+    }
+
+    .outer{
+        width:150px;
+        height:150px;
+    }
+
+    .inner{
+        width:110px;
+        height:110px;
+    }
+
+    svg{
+        width:150px;
+        height:150px;
+    }
+
+    #number,
+    #number2,
+    #number3{
+        font-size:20px;
+    }
+
+    .skill h2{
+        font-size:1.1rem;
+    }
+}
+
+/* Mobile */
+@media (max-width:480px){
+
+    .container{
+        flex-direction:column;
+        align-items:center;
+        gap:35px;
+    }
+
+    .skill{
+        width:160px;
+        height:220px;
+    }
+
+    .outer{
+        width:160px;
+        height:160px;
+    }
+
+    .inner{
+        width:120px;
+        height:120px;
+    }
+
+    svg{
+        width:160px;
+        height:160px;
+    }
+}

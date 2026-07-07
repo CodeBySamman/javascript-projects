@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1f2937;
+  padding: 20px;
+}
+
+/* Clock */
+#clockContainer {
+  position: relative;
+  width: min(90vw, 450px);
+  height: min(90vw, 450px);
+  border: 10px solid #fff;
+  border-radius: 50%;
+  background: #f8fafc;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Numbers optional */
+
+#hour,
+#minute,
+#second {
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  transform-origin: bottom;
+  border-radius: 10px;
+}
+
+/* Hour Hand */
+#hour {
+  width: 6px;
+  height: 25%;
+  background: #000;
+}
+
+/* Minute Hand */
+#minute {
+  width: 4px;
+  height: 33%;
+  background: #2563eb;
+}
+
+/* Second Hand */
+#second {
+  width: 2px;
+  height: 40%;
+  background: #ef4444;
+}
+
+/* Center Dot */
+.center-dot {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background: #000;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.number {
+  position: absolute;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.number1 {
+  top: 12%;
+  right: 24%;
+}
+.number2 {
+  top: 24%;
+  right: 12%;
+}
+.number12 {
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.number3 {
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.number6 {
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.number9 {
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.number4 {
+  bottom: 24%;
+  right: 12%;
+}
+.number5 {
+  bottom: 12%;
+  right: 24%;
+}
+
+.number7 {
+  bottom: 12%;
+  left: 24%;
+}
+.number8 {
+  bottom: 24%;
+  left: 12%;
+}
+
+.number10 {
+  top: 24%;
+  left: 12%;
+}
+.number11 {
+  top: 12%;
+  left: 24%;
+}
+
+@media (max-width: 480px) {
+  .number {
+    font-size: 1rem;
+  }
+
+  #clockContainer {
+    width: 95vw;
+    height: 95vw;
+  }
+
+  #hour {
+    width: 5px;
+  }
+
+  #minute {
+    width: 3px;
+  }
+
+  #second {
+    width: 2px;
+  }
+}
